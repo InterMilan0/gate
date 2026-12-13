@@ -100,6 +100,97 @@ DEFAULT_EDGE_HOSTS = [
     "www.visa.com.sg:8443",
     "icook.tw:8443",
     "ip.sb:8443",
+    "dynadot.com:443",#HK
+    "www.sloomb.com:8443",#HK
+    "www.giannidelprete.it:2087",#HK
+    "fn.130519.xyz:2083",#HK
+    "www.speedtest.net:2053",#HK
+    "saas.sin.fan:2096",#HK
+    "bbs.alipansou.com:2087",#HK
+    "eii.at:443",#HK
+    "api.gzcrtw.com:2083",#HK
+    "auto.dolby.dpdns.org:2083",#HK
+    "cf.777791.xyz:2083",#IN
+    "saas.072159.xyz:2087",#HK
+    "p.etime.vip:2096",#IN
+    "cdn.667891.xyz:2083",#HK
+    "cdn.ctn32.us.kg:2096",#HK
+    "idc.urkeji.com:2083",#HK
+    "www.vastnovel.com:2096",#HK
+    "cdn.204910.best:2053",#HK
+    "www.ventusky.com:2096",#US
+    "rarbg.proxyninja.org:443",#US
+    "crinacle.com:2087",#US
+    "informahealthcare.com:2096",#US
+    "fonts.cdnfonts.com:8443",#US
+    "hy.aaw.qzz.io:443",#US
+    "hzytjy.cn:2083",#HK
+     "fictiv.com:8443",#US
+     "time.is:443",#US
+    "kali.download:8443",#US
+    "skk.moe:8443",#US
+    "op.chinwa.eu.cc:443",#HK
+    "kernelsu.com:2096",#US
+    "t.213891.xyz:2083",#US
+    "carpt.net:8443",#US
+    "www.cancilleria.gov.co:2087",#US
+    "easylist.to:443",#US
+    "iskills.com:2087",#US
+    "i.jpg.dog:2087",#US
+    "codexradar.com:8443",#US
+    "helium.computer:8443",#US
+    "aimagazine.com:2096",#US
+    "form.assaabloy.com:2096",#US
+    "www.applevis.com:2053",#US
+    "unpkg.com:2083",#US
+    "www.canadatype.com:8443",#US
+    "cdn.fiatnorm.us.kg:2083",#US
+    "www.dg22.top:443",#HK
+    "www.petronaftco.com:443",#US
+    "www.timbuktutravel.com:8443",#US
+    "yong.880805.xyz:2083",#US
+    "resources.biginterview.com:443",#US
+    "upfile.live:2083",#US
+    "ippure.com:2087",#US
+    "lt.1930812.xyz:2096",#HK
+    "vayyar.com:2053",#US
+    "envato.com:2053",#US
+    "bizclikmedia.com:2053",#US
+    "autz.org:2053",#US
+    "dogechain.info:2053",#US
+    "lose.edu.eu.org:8443",#US
+    "js.org:2087",#US
+    "sellerlogic.com:2096",#US
+    "cn.vuejs.org:2096",#US
+    "qoj.ac:2053",#US
+    "dnew.cc:443",#HK
+    "kaspa.stream:2053",#US
+    "wsrv.nl:2087",#US
+    "hashi.sbs:2096",#US
+    "cdn.555586.xyz:2083",#US
+    "dl.macked.app:2096",#US
+    "www.moc.gov.tw:2083",#US
+    "grass.io:2083",#US
+    "zen-browser.app:2083",#US
+    "101yaoye.com:2096",#HK
+    "www.sofi.com:2087",#US
+    "encryptedsni.com:443",#US
+    "hubspot.com:443",#US
+    "www.galgamex.net:2096",#IN
+    "help.kolet.com:2083",#US
+    "bitsight.com:2053",#US
+    "www.doiting.com:443",#US
+    "mskcc.org:2087",#US
+    "vegasgeek.com:2053",#US
+    "www.trumpstruth.org:8443",#US
+    "www.trump.com:2053",#US
+    "app.rebase.tv:2083",#US
+    "www.chess.com:2096",#US
+    "jojolsj.jojojing.top:2096",#US
+    "api.producthunt.com:2087",#US
+
+
+
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
